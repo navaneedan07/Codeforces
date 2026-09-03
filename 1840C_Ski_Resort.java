@@ -8,22 +8,18 @@ public class SkiResort {
             int k = sc.nextInt();
             int q = sc.nextInt();
             int[] arr = new int[n];
-            long count = 0;
             long ways = 0;
-            for(int i=0; i<n; i++) {
-                arr[i] = sc.nextInt();
-                if(arr[i]<=q) {
-                    count++;
+            int l = 0;
+            for(int r=0; r<n; r++) {
+                arr[r] = sc.nextInt();
+                if(arr[r]<=q) {
+                    if(r-l+1 >= k)
+                        ways += r-l-k+2;
                 }
                 else {
-                    if(count>=k) {
-                        ways += (count-k+1)*(count-k+2)/2;
-                    }
-                    count = 0;
+                    l = r+1;
                 }
             }
-            if(count >= k)
-                ways += (count-k+1)*(count-k+2)/2;
             System.out.println(ways);
         }
     }
