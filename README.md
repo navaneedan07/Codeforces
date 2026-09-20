@@ -6,21 +6,42 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 1 |
+| 2 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [brute force](#brute-force) (1)
 - [implementation](#implementation) (1)
+- [math](#math) (1)
+- [number theory](#number-theory) (1)
 
 ---
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.java) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
 ---
 
