@@ -6,18 +6,27 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 4 |
+| 3 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [binary search](#binary-search) (1)
 - [brute force](#brute-force) (1)
-- [implementation](#implementation) (1)
+- [greedy](#greedy) (1)
+- [implementation](#implementation) (2)
 - [math](#math) (1)
 - [number theory](#number-theory) (1)
+- [two pointers](#two-pointers) (1)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
 
 ### brute force
 
@@ -25,10 +34,17 @@
 |---|---------|------------|----------|
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
+
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.java) |
 
 ### math
@@ -42,6 +58,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
 
 ---
 
