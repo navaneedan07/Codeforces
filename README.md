@@ -6,35 +6,36 @@
 
 | Total Problems | Topics |
 |---|---|
-| 47 | 23 |
+| 63 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (1)
-- [binary search](#binary-search) (2)
+- [Uncategorized](#uncategorized) (2)
+- [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (11)
+- [brute force](#brute-force) (14)
 - [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (3)
+- [constructive algorithms](#constructive-algorithms) (4)
 - [data structures](#data-structures) (8)
-- [dfs and similar](#dfs-and-similar) (3)
-- [dp](#dp) (2)
+- [dfs and similar](#dfs-and-similar) (4)
+- [dp](#dp) (6)
 - [dsu](#dsu) (2)
 - [games](#games) (1)
 - [geometry](#geometry) (1)
-- [graphs](#graphs) (2)
-- [greedy](#greedy) (20)
+- [graphs](#graphs) (3)
+- [greedy](#greedy) (23)
 - [hashing](#hashing) (2)
-- [implementation](#implementation) (20)
-- [math](#math) (14)
-- [number theory](#number-theory) (1)
+- [implementation](#implementation) (28)
+- [math](#math) (16)
+- [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (5)
-- [strings](#strings) (3)
-- [two pointers](#two-pointers) (8)
+- [strings](#strings) (5)
+- [trees](#trees) (1)
+- [two pointers](#two-pointers) (10)
 
 ---
 
@@ -49,11 +50,15 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 866D | [Buy Low Sell High](https://codeforces.com/contest/866/problem/D) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/866/D%20-%20Buy%20Low%20Sell%20High/solution.java) |
+| 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.java) |
 
 ### binary search
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/279/B%20-%20Books/solution.java) |
+| 474B | [Worms](https://codeforces.com/contest/474/problem/B) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/474/B%20-%20Worms/solution.java) |
+| 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.java) |
 | 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 
@@ -70,6 +75,8 @@
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
 | 217A | [Ice Skating](https://codeforces.com/contest/217/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/217/A%20-%20Ice%20Skating/solution.java) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/231/A%20-%20Team/solution.java) |
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/279/B%20-%20Books/solution.java) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/363/B%20-%20Fence/solution.java) |
 | 550B | [Preparing Olympiad](https://codeforces.com/contest/550/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/550/B%20-%20Preparing%20Olympiad/solution.java) |
 | 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.java) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.java) |
@@ -77,6 +84,7 @@
 | 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.java) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.java) |
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
 ### combinatorics
@@ -92,6 +100,7 @@
 | 1367C | [Social Distance](https://codeforces.com/contest/1367/problem/C) | 1300 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1367/C%20-%20Social%20Distance/solution.java) |
 | 1746B | [Rebellion](https://codeforces.com/contest/1746/problem/B) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1746/B%20-%20Rebellion/solution.java) |
 | 2175B | [XOR Array](https://codeforces.com/contest/2175/problem/B) | 1300 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2175/B%20-%20XOR%20Array/solution.java) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/C%20-%20101/solution.java) |
 
 ### data structures
 
@@ -113,12 +122,17 @@
 | 217A | [Ice Skating](https://codeforces.com/contest/217/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/217/A%20-%20Ice%20Skating/solution.java) |
 | 277A | [Learning Languages](https://codeforces.com/contest/277/problem/A) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/277/A%20-%20Learning%20Languages/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
 
 ### dp
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/363/B%20-%20Fence/solution.java) |
+| 455A | [Boredom](https://codeforces.com/contest/455/problem/A) | 1500 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/455/A%20-%20Boredom/solution.java) |
 | 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.java) |
+| 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.java) |
 | 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.java) |
 
 ### dsu
@@ -146,6 +160,7 @@
 |---|---------|------------|----------|
 | 217A | [Ice Skating](https://codeforces.com/contest/217/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/217/A%20-%20Ice%20Skating/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
 
 ### greedy
 
@@ -154,6 +169,7 @@
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.java) |
 | 230A | [Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/230/A%20-%20Dragons/solution.java) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/231/A%20-%20Team/solution.java) |
+| 337A | [Puzzles](https://codeforces.com/contest/337/problem/A) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/337/A%20-%20Puzzles/solution.java) |
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.java) |
@@ -171,6 +187,8 @@
 | 2252A | [Boss Fight](https://codeforces.com/contest/2252/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2252/A%20-%20Boss%20Fight/solution.java) |
 | 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.java) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/C%20-%20101/solution.java) |
 
 ### hashing
 
@@ -185,9 +203,17 @@
 |---|---------|------------|----------|
 | 4C | [Registration System](https://codeforces.com/contest/4/problem/C) | 1300 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/4/C%20-%20Registration%20System/solution.java) |
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/158/A%20-%20Next%20Round/solution.java) |
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/279/B%20-%20Books/solution.java) |
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
+| 474B | [Worms](https://codeforces.com/contest/474/problem/B) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/474/B%20-%20Worms/solution.java) |
+| 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/486/A%20-%20Calculating%20Function/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.java) |
+| 677A | [Vanya and Fence](https://codeforces.com/contest/677/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/677/A%20-%20Vanya%20and%20Fence/solution.java) |
+| 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.java) |
+| 734A | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/734/A%20-%20Anton%20and%20Danik/solution.java) |
+| 977B | [Two-gram](https://codeforces.com/contest/977/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/977/B%20-%20Two-gram/solution.java) |
 | 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.java) |
 | 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
 | 1703B | [ICPC Balloons](https://codeforces.com/contest/1703/problem/B) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1703/B%20-%20ICPC%20Balloons/solution.java) |
@@ -210,6 +236,7 @@
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.java) |
+| 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/486/A%20-%20Calculating%20Function/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 1367C | [Social Distance](https://codeforces.com/contest/1367/problem/C) | 1300 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1367/C%20-%20Social%20Distance/solution.java) |
 | 1520D | [Same Differences](https://codeforces.com/contest/1520/problem/D) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1520/D%20-%20Same%20Differences/solution.java) |
@@ -221,12 +248,14 @@
 | 2258A | [Odd Eraser](https://codeforces.com/contest/2258/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/A%20-%20Odd%20Eraser/solution.java) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
+| 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/B%20-%20Minus%20Two/solution.java) |
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/B%20-%20Minus%20Two/solution.java) |
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.java) |
 
 ### shortest paths
@@ -250,13 +279,22 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.java) |
+| 734A | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/734/A%20-%20Anton%20and%20Danik/solution.java) |
+| 977B | [Two-gram](https://codeforces.com/contest/977/problem/B) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/977/B%20-%20Two-gram/solution.java) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.java) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2242/A%20-%20Bigrams/solution.java) |
+
+### trees
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
 
 ### two pointers
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/279/B%20-%20Books/solution.java) |
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.java) |
 | 1701C | [Schedule Management](https://codeforces.com/contest/1701/problem/C) | 1400 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1701/C%20-%20Schedule%20Management/solution.java) |
@@ -265,6 +303,7 @@
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 | 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.java) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.java) |
 
 ---
 
