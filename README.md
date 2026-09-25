@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 67 | 24 |
+| 68 | 24 |
 
 ---
 
@@ -23,12 +23,12 @@
 - [dfs and similar](#dfs-and-similar) (4)
 - [dp](#dp) (6)
 - [dsu](#dsu) (2)
-- [games](#games) (1)
+- [games](#games) (2)
 - [geometry](#geometry) (1)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (24)
+- [greedy](#greedy) (25)
 - [hashing](#hashing) (2)
-- [implementation](#implementation) (28)
+- [implementation](#implementation) (29)
 - [math](#math) (16)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
@@ -149,6 +149,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2255A | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2255/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2255/A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.java) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | 900 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.java) |
 
 ### geometry
@@ -189,6 +190,7 @@
 | 2176A | [Operations with Inversions](https://codeforces.com/contest/2176/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2176/A%20-%20Operations%20with%20Inversions/solution.java) |
 | 2252A | [Boss Fight](https://codeforces.com/contest/2252/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2252/A%20-%20Boss%20Fight/solution.java) |
 | 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.java) |
+| 2255A | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2255/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2255/A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.java) |
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2259/C%20-%20101/solution.java) |
@@ -231,6 +233,7 @@
 | 2172A | [ASCII Art Contest](https://codeforces.com/contest/2172/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2172/A%20-%20ASCII%20Art%20Contest/solution.java) |
 | 2172E | [Number Maze](https://codeforces.com/contest/2172/problem/E) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2172/E%20-%20Number%20Maze/solution.java) |
 | 2176A | [Operations with Inversions](https://codeforces.com/contest/2176/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2176/A%20-%20Operations%20with%20Inversions/solution.java) |
+| 2255A | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2255/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2255/A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.java) |
 
