@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 65 | 24 |
+| 67 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (5)
 - [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (14)
@@ -52,6 +52,8 @@
 | 866D | [Buy Low Sell High](https://codeforces.com/contest/866/problem/D) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/866/D%20-%20Buy%20Low%20Sell%20High/solution.java) |
 | 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.java) |
 | 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.java) |
+| 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.java) |
+| 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.java) |
 
 ### binary search
 
