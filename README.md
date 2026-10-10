@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 69 | 24 |
+| 70 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (6)
+- [Uncategorized](#uncategorized) (7)
 - [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (14)
@@ -55,6 +55,7 @@
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.java) |
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.java) |
 | 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.java) |
+| 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.java) |
 
 ### binary search
 
