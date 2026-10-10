@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 68 | 24 |
+| 69 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (14)
@@ -54,6 +54,7 @@
 | 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.java) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.java) |
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.java) |
+| 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.java) |
 
 ### binary search
 
