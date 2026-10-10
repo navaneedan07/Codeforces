@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 71 | 24 |
+| 72 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (8)
+- [Uncategorized](#uncategorized) (9)
 - [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (14)
@@ -57,6 +57,7 @@
 | 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.java) |
 | 2271B | [MEX Game](https://codeforces.com/contest/2271/problem/B) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/B%20-%20MEX%20Game/solution.java) |
 | 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.java) |
+| 2271D | [Target Infection](https://codeforces.com/contest/2271/problem/D) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2271/D%20-%20Target%20Infection/solution.java) |
 
 ### binary search
 
