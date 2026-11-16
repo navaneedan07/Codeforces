@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 75 | 24 |
+| 76 | 24 |
 
 ---
 
@@ -28,12 +28,12 @@
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (26)
 - [hashing](#hashing) (2)
-- [implementation](#implementation) (29)
+- [implementation](#implementation) (30)
 - [math](#math) (16)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (5)
-- [strings](#strings) (6)
+- [strings](#strings) (7)
 - [trees](#trees) (1)
 - [two pointers](#two-pointers) (10)
 
@@ -243,6 +243,7 @@
 | 2255A | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2255/problem/A) | 1200 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2255/A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.java) |
 | 2258B2 | [Carrot Chopdown (Hard Version)](https://codeforces.com/contest/2258/problem/B2) | 1600 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2258/B2%20-%20Carrot%20Chopdown%20(Hard%20Version)/solution.java) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.java) |
+| 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.java) |
 
 ### math
 
@@ -298,6 +299,7 @@
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.java) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2242/A%20-%20Bigrams/solution.java) |
 | 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | Unrated | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.java) |
+| 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [Java 21](https://github.com/navaneedan07/Codeforces/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.java) |
 
 ### trees
 
